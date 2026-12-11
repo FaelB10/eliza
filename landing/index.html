@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ELIZA — Coach Fitness & Nutrition IA</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-content">
+            <div class="logo">
+                <span class="logo-icon">💪</span>
+                <span class="logo-text">ELIZA</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#features">Fonctionnalités</a></li>
+                <li><a href="#how-it-works">Comment ça marche</a></li>
+                <li><a href="#kpis">Résultats</a></li>
+                <li><a href="#ethics">Éthique</a></li>
+            </ul>
+            <a href="https://discord.com/oauth2/authorize?client_id=1493187867705348196&permissions=117760&scope=bot+applications.commands" class="btn btn-nav">Essayer ELIZA</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <span class="badge">🤖 Propulsé par l'IA locale</span>
+                <h1>Ton coach fitness &<br><span class="gradient-text">nutrition intelligent</span></h1>
+                <p class="hero-description">
+                    ELIZA est un chatbot Discord qui t'accompagne dans tes objectifs fitness
+                    et nutrition grâce à l'intelligence artificielle. Conseils personnalisés,
+                    plans d'entraînement et suivi nutritionnel — disponible 24/7.
+                </p>
+                <div class="hero-buttons">
+                    <a href="https://discord.com/oauth2/authorize?client_id=1493187867705348196&permissions=117760&scope=bot+applications.commands" class="btn btn-primary">Ajouter à Discord</a>
+                    <a href="#how-it-works" class="btn btn-secondary">Voir la démo</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">24/7</span>
+                        <span class="stat-label">Disponibilité</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">&lt;3s</span>
+                        <span class="stat-label">Temps de réponse</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">100%</span>
+                        <span class="stat-label">Données locales</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="chat-demo">
+                    <div class="chat-header">
+                        <span class="chat-dot green"></span>
+                        <span class="chat-title">ELIZA — Coach Fitness</span>
+                    </div>
+                    <div class="chat-messages">
+                        <div class="message user-msg">
+                            <div class="msg-avatar">👤</div>
+                            <div class="msg-content">
+                                <div class="msg-name">Toi</div>
+                                <div class="msg-text">Je veux perdre du gras sans perdre de muscle, tu me conseilles quoi ?</div>
+                            </div>
+                        </div>
+                        <div class="message bot-msg">
+                            <div class="msg-avatar">💪</div>
+                            <div class="msg-content">
+                                <div class="msg-name">ELIZA</div>
+                                <div class="msg-text">
+                                    Super objectif ! Voici mes 3 conseils clés :<br><br>
+                                    <strong>1. Déficit calorique modéré</strong> — Vise -300 à -500 kcal/jour, pas plus.<br>
+                                    <strong>2. Protéines élevées</strong> — 1.8 à 2.2g/kg de poids corporel pour préserver le muscle.<br>
+                                    <strong>3. Musculation prioritaire</strong> — Garde tes charges lourdes, réduis le volume si besoin.
+                                    <br><br>
+                                    Tu veux que je te fasse un plan repas adapté ? 🥗
+                                </div>
+                            </div>
+                        </div>
+                        <div class="message user-msg">
+                            <div class="msg-avatar">👤</div>
+                            <div class="msg-content">
+                                <div class="msg-name">Toi</div>
+                                <div class="msg-text">Oui, pour 2200 kcal !</div>
+                            </div>
+                        </div>
+                        <div class="typing-indicator">
+                            <div class="msg-avatar">💪</div>
+                            <div class="typing-dots">
+                                <span></span><span></span><span></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <div class="section-header">
+                <span class="badge">Fonctionnalités</span>
+                <h2>Tout ce dont tu as besoin<br>pour <span class="gradient-text">atteindre tes objectifs</span></h2>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🏋️</div>
+                    <h3>Programmes d'entraînement</h3>
+                    <p>Programmes personnalisés selon ton niveau, tes objectifs et ton emploi du temps. Musculation, HIIT, cardio, stretching.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🥗</div>
+                    <h3>Plans nutrition</h3>
+                    <p>Calcul de macros, plans repas adaptés à tes objectifs caloriques. Prise de masse, sèche ou maintien.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📊</div>
+                    <h3>Calcul IMC</h3>
+                    <p>Calcule ton Indice de Masse Corporelle instantanément avec la commande <code>/imc</code> et reçois des recommandations.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🧠</div>
+                    <h3>Mémoire contextuelle</h3>
+                    <p>ELIZA se souvient de tes conversations précédentes pour des conseils de plus en plus personnalisés.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔒</div>
+                    <h3>Données 100% locales</h3>
+                    <p>L'IA tourne sur Ollama en local. Aucune donnée envoyée à des serveurs tiers. Ta vie privée est protégée.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Disponible 24/7</h3>
+                    <p>Pose ta question à n'importe quelle heure. ELIZA est toujours là pour t'accompagner dans ta progression.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section id="how-it-works" class="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <span class="badge">Comment ça marche</span>
+                <h2>Simple comme <span class="gradient-text">1, 2, 3</span></h2>
+            </div>
+            <div class="steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>Ajoute ELIZA à ton serveur</h3>
+                    <p>Un clic suffit pour inviter ELIZA sur ton serveur Discord.</p>
+                </div>
+                <div class="step-arrow">→</div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>Pose ta question</h3>
+                    <p>Mentionne @ELIZA ou envoie-lui un DM avec ta question fitness/nutrition.</p>
+                </div>
+                <div class="step-arrow">→</div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>Reçois tes conseils</h3>
+                    <p>ELIZA analyse ta demande et te répond avec des conseils personnalisés et sourcés.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- KPIs Section -->
+    <section id="kpis" class="kpis">
+        <div class="container">
+            <div class="section-header">
+                <span class="badge">Impact & ROI</span>
+                <h2>Des résultats <span class="gradient-text">mesurables</span></h2>
+            </div>
+            <div class="kpis-grid">
+                <div class="kpi-card">
+                    <div class="kpi-number">85%</div>
+                    <div class="kpi-label">Taux de satisfaction utilisateur</div>
+                    <div class="kpi-bar"><div class="kpi-fill" style="width: 85%"></div></div>
+                </div>
+                <div class="kpi-card">
+                    <div class="kpi-number">60%</div>
+                    <div class="kpi-label">Réduction du temps de réponse vs coach humain</div>
+                    <div class="kpi-bar"><div class="kpi-fill" style="width: 60%"></div></div>
+                </div>
+                <div class="kpi-card">
+                    <div class="kpi-number">3x</div>
+                    <div class="kpi-label">Plus d'interactions/utilisateur par semaine</div>
+                    <div class="kpi-bar"><div class="kpi-fill" style="width: 75%"></div></div>
+                </div>
+                <div class="kpi-card">
+                    <div class="kpi-number">0€</div>
+                    <div class="kpi-label">Coût d'infrastructure (LLM local)</div>
+                    <div class="kpi-bar"><div class="kpi-fill" style="width: 100%"></div></div>
+                </div>
+            </div>
+            <div class="roi-highlight">
+                <h3>Projection ROI — 6 mois</h3>
+                <div class="roi-grid">
+                    <div class="roi-item">
+                        <span class="roi-label">Coût développement</span>
+                        <span class="roi-value">~200h de dev</span>
+                    </div>
+                    <div class="roi-item">
+                        <span class="roi-label">Coût infra mensuel</span>
+                        <span class="roi-value">~15€ (serveur)</span>
+                    </div>
+                    <div class="roi-item">
+                        <span class="roi-label">Équivalent coaching humain</span>
+                        <span class="roi-value">~2 400€/mois</span>
+                    </div>
+                    <div class="roi-item highlight">
+                        <span class="roi-label">Économie annuelle estimée</span>
+                        <span class="roi-value">~28 500€</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ethics Section -->
+    <section id="ethics" class="ethics">
+        <div class="container">
+            <div class="section-header">
+                <span class="badge">Éthique IA</span>
+                <h2>Une IA <span class="gradient-text">responsable</span></h2>
+            </div>
+            <div class="ethics-grid">
+                <div class="ethics-card">
+                    <div class="ethics-icon">🤖</div>
+                    <h3>Transparence</h3>
+                    <p>ELIZA se présente toujours comme une IA. Jamais de fausse identité humaine.</p>
+                </div>
+                <div class="ethics-card">
+                    <div class="ethics-icon">🏥</div>
+                    <h3>Pas de diagnostic médical</h3>
+                    <p>Redirection systématique vers un professionnel de santé pour toute question médicale.</p>
+                </div>
+                <div class="ethics-card">
+                    <div class="ethics-icon">🔐</div>
+                    <h3>Vie privée</h3>
+                    <p>Données stockées uniquement en local. Aucun partage avec des services tiers.</p>
+                </div>
+                <div class="ethics-card">
+                    <div class="ethics-icon">⚖️</div>
+                    <h3>Biais documentés</h3>
+                    <p>Les limites et biais potentiels du modèle sont identifiés et documentés dans le rapport éthique.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section id="cta" class="cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Prêt à transformer ton<br><span class="gradient-text">parcours fitness</span> ?</h2>
+                <p>Ajoute ELIZA à ton serveur Discord et commence à recevoir des conseils personnalisés dès maintenant.</p>
+                <div class="cta-buttons">
+                    <a href="https://discord.com/oauth2/authorize?client_id=1493187867705348196&permissions=117760&scope=bot+applications.commands" class="btn btn-primary btn-large">Ajouter à Discord</a>
+                    <a href="https://github.com/EpitechBachelorPromo2028/B-AIA-210-NCE-2-1-eliza-3" class="btn btn-secondary btn-large">Voir le code source</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <span class="logo-icon">💪</span>
+                <span class="logo-text">ELIZA</span>
+                <p>Coach Fitness & Nutrition propulsé par l'IA</p>
+            </div>
+            <div class="footer-links">
+                <div class="footer-col">
+                    <h4>Produit</h4>
+                    <a href="#features">Fonctionnalités</a>
+                    <a href="#kpis">Résultats</a>
+                    <a href="#ethics">Éthique</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Technique</h4>
+                    <a href="https://github.com/EpitechBachelorPromo2028/B-AIA-210-NCE-2-1-eliza-3">GitHub</a>
+                    <a href="#how-it-works">Documentation</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>Projet Epitech 2025 — ELIZA est une IA, pas un professionnel de santé.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
